@@ -58,10 +58,10 @@ python whatsapp.py    # schedules the offer message
 Before running:
 
 - In `main.py`, set `email_sender` and `email_password`. For Gmail, use an [App Password](https://support.google.com/accounts/answer/185833), not your account password, and load it from an environment variable rather than typing it into the file.
-- In `whatsapp.py`, set the recipient's number. `pywhatkit` drives WhatsApp Web, so you need to be signed in to it in your default browser.
+- Set the recipient for `whatsapp.py` in international format: `export WHATSAPP_PHONE="+15551234567"`. `pywhatkit` drives WhatsApp Web, so you need to be signed in to it in your default browser.
 
 ## Ideas for a v2
 
 - Read credentials from environment variables / a `.env` file.
 - Let candidates pick a slot through a booking link instead of replying by email.
-- Pull the hired candidate's number from `Selected.csv` instead of hard-coding it.
+- Pull the hired candidate's number from `Selected.csv` instead of an environment variable.
