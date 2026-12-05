@@ -7,7 +7,10 @@ A small Python pipeline that takes a spreadsheet of applicants, shortlists the o
 ![Gmail SMTP](https://img.shields.io/badge/Gmail%20SMTP-EA4335?style=flat-square&logo=gmail&logoColor=white)
 ![WhatsApp](https://img.shields.io/badge/pywhatkit-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 
-<!-- DEMO: replace with a Recordly recording of main.py producing Selected.csv -->
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Hiring pipeline demo: 10 applicants shortlisted to 3, invites emailed, offer sent on WhatsApp" width="800"></a>
+  <br><sub>▶ Click for the full video with sound</sub>
+</p>
 
 ## Pipeline
 
